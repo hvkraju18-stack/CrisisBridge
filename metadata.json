@@ -1,0 +1,7 @@
+{
+  "name": "CrisisBridge",
+  "description": "A universal bridge converting unstructured crisis data into structured, life-saving actions using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
